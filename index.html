@@ -514,30 +514,5 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px;font-size:14px;color
   });
 })();
 </script>
-<script>
-// Джарвис — ИИ-ассистент сайта: кружок справа внизу, голосом (Chrome, Edge, Safari) и текстом.
-// Сервер — https://mytender.kz/jarvis/ (служба jarvis-embed), голос — синтез речи браузера.
-(function () {
-  var go = function (id) { return function () { var el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: "smooth" }); }; };
-  window.JarvisSite = {
-    name: "JARVIS SOFT",
-    about: "Сайт ТОО «JARVIS SOFT» (Шымкент): разработка на заказ — веб-сервисы, мобильные приложения, интеграции с 1С и CRM, " +
-      "автоматизация процессов и ИИ-решения; свои продукты — MyTender (госзакупки) и SuperMind (карты, задачи, заметки). " +
-      "Цен на сайте нет и называть их нельзя: сроки и стоимость определяются после заявки и фиксируются в договоре. " +
-      "Помогайте посетителю понять, что мы делаем, и предложите оставить заявку в форме «Расскажите о задаче» " +
-      "или написать в WhatsApp / позвонить по номеру из раздела контактов.",
-    commands: [
-      { id: "open:services", name: "Услуги", aliases: ["что вы делаете", "разработка"], done: "Вот наши услуги.", run: go("services") },
-      { id: "open:products", name: "Продукты", aliases: ["MyTender", "SuperMind", "наши продукты"], done: "Вот наши продукты.", run: go("products") },
-      { id: "open:process", name: "Как работаем", aliases: ["этапы", "договор", "процесс"], done: "Вот как мы работаем.", run: go("process") },
-      { id: "open:tech", name: "Технологии", aliases: ["стек"], done: "Вот наши технологии.", run: go("tech") },
-      { id: "open:faq", name: "Частые вопросы", aliases: ["вопросы", "FAQ"], done: "Вот частые вопросы.", run: go("faq") },
-      { id: "open:order", name: "Заявка", aliases: ["оставить заявку", "форма заявки", "заказать"], done: "Вот форма заявки.", run: go("order") },
-      { id: "open:contacts", name: "Контакты", aliases: ["телефон", "адрес", "WhatsApp"], done: "Вот наши контакты.", run: go("contacts") },
-    ],
-  };
-})();
-</script>
-<script src="https://mytender.kz/jarvis/jarvis.js" defer></script>
 </body>
 </html>
