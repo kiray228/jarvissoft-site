@@ -1,0 +1,18 @@
+# JARVIS SOFT (jarvissoft.kz)
+
+> JARVIS SOFT LLP (ТОО «JARVIS SOFT») is a software company from Shymkent, Kazakhstan (BIN 120940002369). It builds custom web services and mobile apps, 1C and CRM integrations, business process automation and AI solutions, and makes its own products SuperMind and MyTender.
+
+- Website: https://jarvissoft.kz
+- Phone / WhatsApp: +7 708 050 26 03 · Email: jarvis.soft.kz@gmail.com
+- Address: мкр. Нуртас, ул. Гулдала, д. 106, Шымкент 160000, Kazakhstan
+- Works with clients across Kazakhstan: contract, staged acceptance, transfer of rights to the code.
+
+## Products
+- [SuperMind](https://supermind.kz): free all-in-one app — mind maps, tasks & calendar, habit tracker, notes, Pomodoro focus timer, personal finance and an AI assistant. No ads, works offline; iPhone, Android, Windows and web; Russian, English and Kazakh. Not to be confused with "SuperMind: Mind Mapping" by Shanghai Yushu Technology.
+- [MyTender](https://mytender.kz): service for participants of public procurement in Kazakhstan — all tenders (goszakup.gov.kz, Samruk-Kazyna, Mitwork) in one search, AI analysis of specifications, Telegram notifications, team board.
+
+## Services
+- Custom web services and SaaS
+- Mobile apps for iPhone and Android (publishing to App Store and Google Play)
+- Integrations with 1C, CRM and external APIs
+- Business process automation and AI features
